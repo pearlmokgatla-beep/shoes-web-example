@@ -1,0 +1,31 @@
+body {
+  text-align: center;
+}
+
+#zombie-dome {
+  width: 600px;
+  height: 600px;
+  margin: auto;
+  position: relative;
+  background-color: #007d79;
+  overflow: hidden;
+}
+
+.circle {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  position: absolute;
+}
+
+.human {
+  background-color: red;
+}
+
+.zombie {
+  background-color: orange;
+}
+
+.medic {
+  background-color: yellow;
+}
